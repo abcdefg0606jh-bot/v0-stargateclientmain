@@ -1,0 +1,27 @@
+# =====================================================
+# StarNet Code Owners
+# =====================================================
+# Defines code ownership for review requirements
+# =====================================================
+
+# Default owners for everything
+* @starnet-core
+
+# Core library - requires security review
+/lib/starnet/core/ @starnet-security @starnet-core
+/lib/starnet/messaging/ @starnet-security @starnet-core
+
+# UI Components
+/components/starnet/ @starnet-ui
+/components/ui/ @starnet-ui
+
+# CI/CD and automation
+/.github/ @starnet-devops
+/scripts/ @starnet-devops
+
+# Documentation
+/docs/ @starnet-docs
+*.md @starnet-docs
+
+# Security-sensitive files - require multiple approvals
+/lib/starnet/core/index.ts @starnet-security @starnet-lead
